@@ -29,7 +29,7 @@ The workbook uses a synthetic retail sales dataset designed to resemble a real-w
 Dashboard Image:
 <img src="Retail Sales Dashboard Image.png" width="100%"><br><br>
 Search Box Filter Image:
-<img src="Search Box with Filter.png" width="100%"><br><br>
+<img src="Search Box With Filter.png" width="100%"><br><br>
 
 
 | Dataset | Records / Description |
